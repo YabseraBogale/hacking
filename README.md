@@ -1,1 +1,3 @@
 # hacking
+
+fault rate calculation
